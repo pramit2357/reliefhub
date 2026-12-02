@@ -1,0 +1,8 @@
+node_modules
+dist
+tests
+seed.py
+*.db
+.env*
+__pycache__
+.pytest_cache
